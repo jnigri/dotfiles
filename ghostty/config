@@ -16,3 +16,6 @@ window-padding-color = extend-always
 # Agent logos (Claude Code, Codex, OpenCode) for the tmux agent picker.
 # Font built from devicons.io SVGs by tmux/agent-icons/build.py.
 font-codepoint-map = U+F2000-U+F2002=AgentIcons
+
+# Subtle static film grain over the background (no iTime, so it never animates).
+custom-shader = shaders/grain.glsl
